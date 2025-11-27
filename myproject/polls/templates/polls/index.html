@@ -1,0 +1,167 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Foodieland</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'polls/style.css' %}">
+  
+  <!-- FontAwesome (ikonlar üçün) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!--Ən üst hissə-->
+  <header>
+    <div class="logo">Foodieland.</div>
+
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Recipes</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+      <a href="#">About us</a>
+    </nav>
+
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </header>
+
+
+  <!--Kategoriya-->
+  <section class="categories">
+    <div class="categories-header">
+      <h2>Categories</h2>
+      <a href="#" class="view-all">View all categories</a>
+    </div>
+
+    <div class="category-container">
+      <div class="category">
+        <img src="https://rms-media-prod.generalmills.com/e28c2f03-5c35-4c3f-bef5-472853a1b885.jpg" alt="Breakfast" />
+        <p>Breakfast</p>
+      </div>
+
+      <div class="category">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOgIScypZ_9KFAsrX7jAQx_wuCXc7S7HkGQg&s" alt="Vegan" />
+        <p>Vegan</p>
+      </div>
+
+      <div class="category">
+        <img src="https://www.safefood.net/getmedia/94101697-3c3f-4fe1-8ae8-5b595d3814ba/medium-rare-steak.jpg?width=2000&height=1333&ext=.jpg" alt="Meat" />
+        <p>Meat</p>
+      </div>
+
+      <div class="category">
+        <img src="https://images.immediate.co.uk/production/volatile/sites/2/2018/09/OLI-0918_HereNow-CremeCaramel_28005-cb31e47.jpg?quality=90&resize=708,643" alt="Dessert" />
+        <p>Dessert</p>
+      </div>
+
+      <div class="category">
+        <img src="https://www.primalkitchen.com/cdn/shop/articles/20240905221054-pk-greek-salad-0214-min.jpg?v=1725643684" alt="Salad" />
+        <p>Salad</p>
+      </div>
+
+      <div class="category">
+        <img src="https://images.ctfassets.net/0e6jqcgsrcye/1hV5JXjXMMAz2dGoWAVAS9/ed0a71f31f00e98ddc0b0a4172620d0a/Sea_salt_miso_cookies.JPG" alt="Cookies" />
+        <p>Cookies</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!--Resepler-->
+  <section class="recipes">
+    <h2>Simple and tasty recipes</h2>
+
+    <h3>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt 
+      ut labore et dolore magna aliqut enim ad minim </h3>
+
+    <div class="recipes-container">
+
+      <div class="recipe-card">
+        <img src="https://img.taste.com.au/qzFRWIcJ/taste/2016/11/penne-with-spicy-tomato-and-basil-sauce-97573-1.jpeg" alt="Pasta" />
+        <h3>Spicy Pasta with Tomato Sauce</h3>
+        <p>By John Smith • 30 min</p>
+      </div>
+
+      <div class="recipe-card">
+        <img src="https://cookieandkate.com/images/2018/08/best-avocado-salad-recipe-4.jpg" alt="Salad" />
+        <h3>Fresh Avocado Salad</h3>
+        <p>By Anna Brown • 15 min</p>
+      </div>
+
+      <div class="recipe-card">
+        <img src="https://www.recipetineats.com/tachyon/2022/08/Stack-of-cheeseburgers.jpg" alt="Burger" />
+        <h3>Cheesy Beef Burger</h3>
+        <p>By Michael Lee • 25 min</p>
+      </div>
+
+      <div class="recipe-card">
+        <img src="https://thecozyapron.com/wp-content/uploads/2018/07/vegetable-soup_thecozyapron_1.jpg" alt="Soup" />
+        <h3>Healthy Vegetable Soup</h3>
+        <p>By Emma Wilson • 20 min</p>
+      </div>
+
+      <div class="recipe-card">
+        <img src="https://www.laurafuentes.com/wp-content/uploads/2024/08/Honey-pancakes_WP-featured.jpg" alt="Pancake" />
+        <h3>Classic Pancakes with Honey</h3>
+        <p>By Sarah Kim • 10 min</p>
+      </div>
+
+      <div class="recipe-card">
+        <img src="https://www.unicornsinthekitchen.com/wp-content/uploads/2021/11/Grilled-Steak-SQ.jpg" alt="Steak" />
+        <h3>Grilled Steak with Herbs</h3>
+        <p>By Alex Green • 40 min</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!--Abunə hissəsi-->
+  <section class="subscribe">
+    <div class="subscribe-content">
+      <h2>Deliciousness to your inbox</h2>
+      <p>Subscribe to get delicious recipes and updates straight to your inbox.</p>
+      <form>
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="logo">Foodieland.</div>
+    
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Recipes</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+      <a href="#">About us</a>
+    </nav>
+  </footer>
+
+
+  <!--Sosial icon və qurucu-->
+  <hr>
+  <aside>
+    <p>&copy; 2025 Flowbase. Powered by Fikrət Üzeyirov</p>
+
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </aside>
+
+</body>
+</html>
